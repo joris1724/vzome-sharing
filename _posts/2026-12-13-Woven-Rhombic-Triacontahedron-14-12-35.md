@@ -12,7 +12,7 @@ layout: vzome
  
 {% endcomment %}
 
-The Rhombic Triacontahedron is a parallelogram-only zonohedron. The 60 faces form 6 <i>zones</i>. The scenes in the following vZome model view these zones as <b>rings</b> of 10 struts, equilaterally wrapped around the polyhedron. In the final scene, the originating polyhedron is removed for clarity.
+The Rhombic Triacontahedron is a parallelogram-only zonohedron. The 30 faces form 6 <i>zones</i>. The scenes in the following vZome model view these zones as <b>rings</b> of 10 struts, equilaterally wrapped around the polyhedron. In the final scene, the originating polyhedron is removed for clarity.
 
 <figure style="width: 87%; margin: 5%">
   <div style='display:flex;'><div style='margin: auto;'><vzome-viewer-start label='first step'></vzome-viewer-start><vzome-viewer-previous label='prev step'></vzome-viewer-previous><vzome-viewer-next label='next step'></vzome-viewer-next><vzome-viewer-end label='final step'></vzome-viewer-end></div></div>
