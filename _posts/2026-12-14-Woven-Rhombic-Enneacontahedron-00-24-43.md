@@ -36,7 +36,7 @@ Taking the same approach as for the <a href="https://joris1724.github.io/vzome-s
   </figcaption>
 </figure>
 
-In each zone ring, two struts of the second type are linked by a chain of two struts of the first type. Follow <a href="https://joris1724.github.io/vzome-sharing/2026/12/14/Woven-Rhombic-Enneacontahedron-00-24-43.3mf">this link</a> if you'd like to print a copy for yourself.
+In each zone ring, two struts of the second type are linked by a chain of two struts of the first type. Follow <a href="https://joris1724.github.io/vzome-sharing/2026/12/14/00-24-43-Woven-Rhombic-Enneacontahedron/Woven-Rhombic-Enneacontahedron.3mf">this link</a> if you'd like to print a copy for yourself.
 <p>
 
 Apparently <a href="https://sketchfab.com/3d-models/woven-rhombic-enneacontahedron-c53996b95a624053bdde4d999e776d2e">Robin Houston</a> contemplates an enneacontahedron version of his <a href="https://www.nothingyetdesigns.com/collections/ipp-past-and-present/products/alhambra">Alhambra</a> puzzle. Probably, some adjustments are still needed to handle the two strut types.

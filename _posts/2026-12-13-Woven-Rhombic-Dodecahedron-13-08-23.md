@@ -38,4 +38,4 @@ Such a woven net of rings can easily be modeled with Zometool, using only yellow
   </figcaption>
 </figure>
 
-Beautiful and rock-solid. Follow <a href="https://joris1724.github.io/vzome-sharing/2026/12/13/Woven-Rhombic-Dodecahedron-13-08-23.3mf">this link</a> if you'd like to print a copy for yourself.
+Beautiful and rock-solid. Follow <a href="https://joris1724.github.io/vzome-sharing/2026/12/13/13-08-23-Woven-Rhombic-Dodecahedron/Woven-Rhombic-Dodecahedron.3mf">this link</a> if you'd like to print a copy for yourself.

@@ -37,6 +37,6 @@ Taking the same approach as for the <a href="https://joris1724.github.io/vzome-s
   </figcaption>
 </figure>
 
-Follow <a href="https://joris1724.github.io/vzome-sharing/2026/12/13/Woven-Rhombic-Triacontahedron-14-12-35.3mf">this link</a> if you'd like to print a copy for yourself.
+Follow <a href="https://joris1724.github.io/vzome-sharing/2026/12/13/14-12-35-Woven-Rhombic-Triacontahedron/Woven-Rhombic-Triacontahedron.3mf">this link</a> if you'd like to print a copy for yourself.
 <p>
 <a href="https://www.nothingyetdesigns.com/collections/ipp-past-and-present/products/alhambra">Robin Houston</a> made a similar model, using kind of <i>mortise and tenon</i> joints. Apparently, the model was presented at IPP43, a secretive meeting of puzzle enthousiasts.
