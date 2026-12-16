@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <vzome:vZome xmlns:vzome="http://xml.vzome.com/vZome/4.0.0/" buildNumber="117" field="golden" version="7.1">
-  <EditHistory editNumber="113" lastStickyEdit="92">
+  <EditHistory editNumber="114" lastStickyEdit="114">
     <ImportColoredMeshJson projection="Quaternion" quaternion="1 0 0 0 0 0 0 0" scale="1 0">{
   "field" : "golden",
   "vertices" : [ [ [ -3, -5, 1 ], [ -2, -3, 1 ], [ 0, 0, 1 ] ], [ [ -3, -5, 1 ], [ 0, 0, 1 ], [ -1, -2, 1 ] ], [ [ -3, -5, 1 ], [ 0, 0, 1 ], [ 1, 2, 1 ] ], [ [ -3, -5, 1 ], [ 2, 3, 1 ], [ 0, 0, 1 ] ], [ [ -2, -3, 1 ], [ -2, -3, 1 ], [ -2, -3, 1 ] ], [ [ -2, -3, 1 ], [ -2, -3, 1 ], [ 2, 3, 1 ] ], [ [ -2, -3, 1 ], [ 0, 0, 1 ], [ -3, -5, 1 ] ], [ [ -2, -3, 1 ], [ 0, 0, 1 ], [ 3, 5, 1 ] ], [ [ -2, -3, 1 ], [ 2, 3, 1 ], [ -2, -3, 1 ] ], [ [ -2, -3, 1 ], [ 2, 3, 1 ], [ 2, 3, 1 ] ], [ [ -1, -2, 1 ], [ -3, -5, 1 ], [ 0, 0, 1 ] ], [ [ -1, -2, 1 ], [ 3, 5, 1 ], [ 0, 0, 1 ] ], [ [ 0, 0, 1 ], [ -3, -5, 1 ], [ -2, -3, 1 ] ], [ [ 0, 0, 1 ], [ -3, -5, 1 ], [ 2, 3, 1 ] ], [ [ 0, 0, 1 ], [ -1, -2, 1 ], [ -3, -5, 1 ] ], [ [ 0, 0, 1 ], [ -1, -2, 1 ], [ 3, 5, 1 ] ], [ [ 0, 0, 1 ], [ 0, 0, 1 ], [ 0, 0, 1 ] ], [ [ 0, 0, 1 ], [ 1, 2, 1 ], [ -3, -5, 1 ] ], [ [ 0, 0, 1 ], [ 1, 2, 1 ], [ 3, 5, 1 ] ], [ [ 0, 0, 1 ], [ 3, 5, 1 ], [ -2, -3, 1 ] ], [ [ 0, 0, 1 ], [ 3, 5, 1 ], [ 2, 3, 1 ] ], [ [ 1, 2, 1 ], [ -3, -5, 1 ], [ 0, 0, 1 ] ], [ [ 1, 2, 1 ], [ 3, 5, 1 ], [ 0, 0, 1 ] ], [ [ 2, 3, 1 ], [ -2, -3, 1 ], [ -2, -3, 1 ] ], [ [ 2, 3, 1 ], [ -2, -3, 1 ], [ 2, 3, 1 ] ], [ [ 2, 3, 1 ], [ 0, 0, 1 ], [ -3, -5, 1 ] ], [ [ 2, 3, 1 ], [ 0, 0, 1 ], [ 3, 5, 1 ] ], [ [ 2, 3, 1 ], [ 2, 3, 1 ], [ -2, -3, 1 ] ], [ [ 2, 3, 1 ], [ 2, 3, 1 ], [ 2, 3, 1 ] ], [ [ 3, 5, 1 ], [ -2, -3, 1 ], [ 0, 0, 1 ] ], [ [ 3, 5, 1 ], [ 0, 0, 1 ], [ -1, -2, 1 ] ], [ [ 3, 5, 1 ], [ 0, 0, 1 ], [ 1, 2, 1 ] ], [ [ 3, 5, 1 ], [ 2, 3, 1 ], [ 0, 0, 1 ] ] ],
@@ -586,9 +586,13 @@
 }
 </ImportColoredMeshJson>
     <BookmarkTool name="tool-4"/>
-    <Hide/>
+    <Hide>
+      <Boolean attrName="org.vorthmann.zome.editor.Command.LOADING_FROM_FILE" value="true"/>
+    </Hide>
     <SelectAll originLast="true"/>
-    <Hide/>
+    <Hide>
+      <Boolean attrName="org.vorthmann.zome.editor.Command.LOADING_FROM_FILE" value="true"/>
+    </Hide>
     <ImportColoredMeshJson projection="Quaternion" quaternion="1 0 0 0 0 0 0 0" scale="1 0">{
   "field" : "golden",
   "vertices" : [ [ [ -5, -8, 2 ], [ -2, -3, 1 ], [ 2, 3, 2 ] ], [ [ -5, -8, 2 ], [ 0, 0, 1 ], [ 4, 7, 2 ] ], [ [ -5, -8, 2 ], [ 2, 3, 1 ], [ 2, 3, 2 ] ], [ [ -1, -2, 2 ], [ -3, -5, 1 ], [ 2, 3, 2 ] ], [ [ -1, -2, 2 ], [ 3, 5, 1 ], [ 2, 3, 2 ] ], [ [ 0, 0, 1 ], [ 0, 0, 1 ], [ 0, 0, 1 ] ], [ [ 1, 2, 2 ], [ -3, -5, 1 ], [ -2, -3, 2 ] ], [ [ 1, 2, 2 ], [ 3, 5, 1 ], [ -2, -3, 2 ] ], [ [ 5, 8, 2 ], [ -2, -3, 1 ], [ -2, -3, 2 ] ], [ [ 5, 8, 2 ], [ 0, 0, 1 ], [ -4, -7, 2 ] ], [ [ 5, 8, 2 ], [ 2, 3, 1 ], [ -2, -3, 2 ] ] ],
@@ -666,7 +670,9 @@
     <SelectManifestation point="0 0 0 0 0 0"/>
     <EndBlock/>
     <BookmarkTool name="tool-5"/>
-    <Hide/>
+    <Hide>
+      <Boolean attrName="org.vorthmann.zome.editor.Command.LOADING_FROM_FILE" value="true"/>
+    </Hide>
     <ImportColoredMeshJson projection="Quaternion" quaternion="1 0 0 0 0 0 0 0" scale="1 0">{
   "field" : "golden",
   "vertices" : [ [ [ -4, -7, 2 ], [ 5, 8, 2 ], [ 0, 0, 1 ] ], [ [ -2, -3, 2 ], [ 1, 2, 2 ], [ -3, -5, 1 ] ], [ [ -2, -3, 2 ], [ 1, 2, 2 ], [ 3, 5, 1 ] ], [ [ -2, -3, 2 ], [ 5, 8, 2 ], [ -2, -3, 1 ] ], [ [ -2, -3, 2 ], [ 5, 8, 2 ], [ 2, 3, 1 ] ], [ [ 0, 0, 1 ], [ 0, 0, 1 ], [ 0, 0, 1 ] ], [ [ 2, 3, 2 ], [ -5, -8, 2 ], [ -2, -3, 1 ] ], [ [ 2, 3, 2 ], [ -5, -8, 2 ], [ 2, 3, 1 ] ], [ [ 2, 3, 2 ], [ -1, -2, 2 ], [ -3, -5, 1 ] ], [ [ 2, 3, 2 ], [ -1, -2, 2 ], [ 3, 5, 1 ] ], [ [ 4, 7, 2 ], [ -5, -8, 2 ], [ 0, 0, 1 ] ] ],
@@ -740,7 +746,9 @@
 </ImportColoredMeshJson>
     <SelectManifestation point="0 0 0 0 0 0"/>
     <BookmarkTool name="tool-6"/>
-    <Hide/>
+    <Hide>
+      <Boolean attrName="org.vorthmann.zome.editor.Command.LOADING_FROM_FILE" value="true"/>
+    </Hide>
     <ApplyTool copyColors="true" name="tool-6" selectInputs="true"/>
     <ApplyTool copyColors="true" name="tool-5" selectInputs="true"/>
     <ApplyTool copyColors="true" name="tool-4" selectInputs="true"/>
@@ -752,7 +760,9 @@
     <DeselectAll/>
     <SelectAll originLast="true"/>
     <EndBlock/>
-    <Hide/>
+    <Hide>
+      <Boolean attrName="org.vorthmann.zome.editor.Command.LOADING_FROM_FILE" value="true"/>
+    </Hide>
     <ApplyTool copyColors="true" name="tool-0" selectInputs="true"/>
     <DeselectAll/>
     <Snapshot id="0"/>
@@ -769,12 +779,18 @@
     <ApplyTool copyColors="true" name="tool-2" selectInputs="true"/>
     <DeselectAll/>
     <ApplyTool copyColors="true" name="tool-1" selectInputs="true"/>
-    <Hide/>
+    <Hide>
+      <Boolean attrName="org.vorthmann.zome.editor.Command.LOADING_FROM_FILE" value="true"/>
+    </Hide>
     <ApplyTool copyColors="true" name="tool-1" selectInputs="true"/>
-    <Hide/>
+    <Hide>
+      <Boolean attrName="org.vorthmann.zome.editor.Command.LOADING_FROM_FILE" value="true"/>
+    </Hide>
     <Snapshot id="2"/>
     <ApplyTool copyColors="true" name="tool-2" selectInputs="true"/>
-    <Hide/>
+    <Hide>
+      <Boolean attrName="org.vorthmann.zome.editor.Command.LOADING_FROM_FILE" value="true"/>
+    </Hide>
     <ApplyTool copyColors="true" name="tool-3" selectInputs="true"/>
     <BeginBlock/>
     <DeselectAll/>
@@ -783,7 +799,9 @@
     <Delete/>
     <Snapshot id="3"/>
     <ApplyTool copyColors="true" name="tool-3" selectInputs="true"/>
-    <Hide/>
+    <Hide>
+      <Boolean attrName="org.vorthmann.zome.editor.Command.LOADING_FROM_FILE" value="true"/>
+    </Hide>
     <ApplyTool copyColors="true" name="tool-4" selectInputs="true"/>
     <BeginBlock/>
     <DeselectAll/>
@@ -792,13 +810,17 @@
     <Delete/>
     <Snapshot id="4"/>
     <ApplyTool copyColors="true" name="tool-4" selectInputs="true"/>
-    <Hide/>
+    <Hide>
+      <Boolean attrName="org.vorthmann.zome.editor.Command.LOADING_FROM_FILE" value="true"/>
+    </Hide>
     <ApplyTool copyColors="true" name="tool-5" selectInputs="true"/>
     <Branch>
       <DeselectAll/>
       <Snapshot id="5"/>
     </Branch>
-    <Hide/>
+    <Hide>
+      <Boolean attrName="org.vorthmann.zome.editor.Command.LOADING_FROM_FILE" value="true"/>
+    </Hide>
     <ApplyTool copyColors="true" name="tool-6" selectInputs="true"/>
     <DeselectAll/>
     <Snapshot id="6"/>
@@ -823,6 +845,7 @@
     <SelectManifestation point="0 0 0 0 0 0"/>
     <EndBlock/>
     <Delete/>
+    <Snapshot id="7"/>
   </EditHistory>
   <notes>
     <page snapshot="0" title="">
@@ -874,6 +897,14 @@
       <content xml:space="preserve"/>
     </page>
     <page snapshot="6" title="">
+      <ViewModel distance="98.38412475585938" far="196.76824951171875" near="0.2459603101015091" parallel="false" stereoAngle="0.0" width="44.272857666015625">
+        <LookAtPoint x="0.0" y="0.0" z="0.0"/>
+        <UpDirection x="-0.2658657133579254" y="0.9273648858070374" z="-0.26327064633369446"/>
+        <LookDirection x="-0.5490013957023621" y="-0.3701401352882385" z="-0.7493966221809387"/>
+      </ViewModel>
+      <content xml:space="preserve"/>
+    </page>
+    <page snapshot="7" title="">
       <ViewModel distance="98.38412475585938" far="196.76824951171875" near="0.2459603101015091" parallel="false" stereoAngle="0.0" width="44.272857666015625">
         <LookAtPoint x="0.0" y="0.0" z="0.0"/>
         <UpDirection x="-0.2658657133579254" y="0.9273648858070374" z="-0.26327064633369446"/>

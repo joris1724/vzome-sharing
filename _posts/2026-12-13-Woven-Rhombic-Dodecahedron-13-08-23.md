@@ -1,7 +1,7 @@
 ---
 title: Zone Rings of the Rhombic Dodecahedron
 description: A self-supporting edge model emphasizing the Rhombic Dodecahedron as an parallelogram-only zonohedron. Designed with vZome and OpenSCAD.
-image: https://joris1724.github.io/vzome-sharing/2026/12/13/13-08-23-Woven-Rhombic-Dodecahedron/Woven-Rhombic-Dodecahedron.png
+image: https://joris1724.github.io/vzome-sharing/2026/12/13/13-08-23-Woven-Rhombic-Dodecahedron/Woven-Rhombic-Dodecahedron.jpg
 published: true
 layout: vzome
 ---
@@ -12,9 +12,9 @@ layout: vzome
  
 {% endcomment %}
 
-The Rhombic Dodecahedron can be described as an classic zonohedron with parallelogram-only faces. The faces form <i>zones</s>, continuous belts of parallel, equal-length edges that wrap around the polyhedron.
+The Rhombic Dodecahedron can be described as an classic zonohedron with parallelogram-only faces. The faces form <i>zones</i>, continuous belts of parallel, equal-length edges that wrap around the polyhedron.
 <p>
-To better visualize the belts, one can connect the midpoints of each pair of edges, like in the following vZome model. The subsequent scenes therein show that one then obtains 4 <b>rings</b> of 6 struts, equilaterally <i>woven</i> around the polyhedron. In the final scene, the originating polyhedron is removed for clarity.
+To better visualize the belts, one can connect the midpoints of each pair of edges, like in the following vZome model. The subsequent scenes therein show that one obtains 4 <b>rings</b> of 6 struts, equilaterally <i>woven</i> around the polyhedron. In the final scene, the originating polyhedron is removed for clarity.
 
 <figure style="width: 87%; margin: 5%">
   <div style='display:flex;'><div style='margin: auto;'><vzome-viewer-start label='first step'></vzome-viewer-start><vzome-viewer-previous label='prev step'></vzome-viewer-previous><vzome-viewer-next label='next step'></vzome-viewer-next><vzome-viewer-end label='final step'></vzome-viewer-end></div></div>
