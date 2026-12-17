@@ -1,6 +1,6 @@
 ---
 title: Zonohedrificated Archimedean Solids
-description: A compilation of vZome models for all thirteen Archimedean solids.
+description: A compilation of vZome models for the Zonohedrification of all thirteen Archimedean solids.
 image: https://joris1724.github.io/vzome-sharing/2026/12/17/07-10-18-Zonohedrificated-Archimedean-Solids/UZ02.png
 published: true
 layout: vzome
