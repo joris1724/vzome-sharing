@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <vzome:vZome xmlns:vzome="http://xml.vzome.com/vZome/4.0.0/" buildNumber="117" field="golden" version="7.1">
-  <EditHistory editNumber="41" lastStickyEdit="93">
+  <EditHistory editNumber="43" lastStickyEdit="43">
     <Branch>
       <ImportColoredMeshJson projection="Quaternion" quaternion="1 0 0 0 0 0 0 0" scale="1 0">{
   "field" : "golden",
@@ -631,272 +631,393 @@
       <Snapshot id="0"/>
     </Branch>
     <DeselectAll/>
-    <Snapshot id="1"/>
-    <Snapshot id="4"/>
-    <BeginBlock/>
-    <SelectManifestation>
-      <polygonVertex at="0 0 -210013/2500 0 297003/5000 0"/>
-      <polygonVertex at="-297003/10000 0 -717029/10000 0 717029/10000 0"/>
-      <polygonVertex at="-210013/5000 0 -210013/2500 0 210013/5000 0"/>
-      <polygonVertex at="-123023/10000 0 -481537/5000 0 297003/10000 0"/>
-    </SelectManifestation>
-    <SelectManifestation>
-      <polygonVertex at="0 0 -210013/2500 0 297003/5000 0"/>
-      <polygonVertex at="-297003/10000 0 -717029/10000 0 717029/10000 0"/>
-      <polygonVertex at="-210013/5000 0 -210013/2500 0 210013/5000 0"/>
-      <polygonVertex at="-123023/10000 0 -481537/5000 0 297003/10000 0"/>
-    </SelectManifestation>
-    <SelectManifestation>
-      <polygonVertex at="-297003/10000 0 -123023/10000 0 481537/5000 0"/>
-      <polygonVertex at="-297003/5000 0 0 0 210013/2500 0"/>
-      <polygonVertex at="-717029/10000 0 -297003/10000 0 717029/10000 0"/>
-      <polygonVertex at="-210013/5000 0 -210013/5000 0 210013/2500 0"/>
-    </SelectManifestation>
-    <SelectManifestation>
-      <polygonVertex at="-297003/10000 0 -123023/10000 0 481537/5000 0"/>
-      <polygonVertex at="-297003/5000 0 0 0 210013/2500 0"/>
-      <polygonVertex at="-717029/10000 0 -297003/10000 0 717029/10000 0"/>
-      <polygonVertex at="-210013/5000 0 -210013/5000 0 210013/2500 0"/>
-    </SelectManifestation>
-    <SelectManifestation>
-      <polygonVertex at="0 0 -210013/2500 0 297003/5000 0"/>
-      <polygonVertex at="-297003/10000 0 -717029/10000 0 717029/10000 0"/>
-      <polygonVertex at="-210013/5000 0 -210013/2500 0 210013/5000 0"/>
-      <polygonVertex at="-123023/10000 0 -481537/5000 0 297003/10000 0"/>
-    </SelectManifestation>
-    <SelectManifestation>
-      <polygonVertex at="0 0 -210013/2500 0 297003/5000 0"/>
-      <polygonVertex at="-297003/10000 0 -717029/10000 0 717029/10000 0"/>
-      <polygonVertex at="-210013/5000 0 -210013/2500 0 210013/5000 0"/>
-      <polygonVertex at="-123023/10000 0 -481537/5000 0 297003/10000 0"/>
-    </SelectManifestation>
-    <SelectManifestation>
-      <polygonVertex at="0 0 -210013/2500 0 297003/5000 0"/>
-      <polygonVertex at="-297003/10000 0 -717029/10000 0 717029/10000 0"/>
-      <polygonVertex at="-210013/5000 0 -210013/2500 0 210013/5000 0"/>
-      <polygonVertex at="-123023/10000 0 -481537/5000 0 297003/10000 0"/>
-    </SelectManifestation>
-    <SelectManifestation>
-      <polygonVertex at="-297003/10000 0 -123023/10000 0 481537/5000 0"/>
-      <polygonVertex at="-297003/5000 0 0 0 210013/2500 0"/>
-      <polygonVertex at="-717029/10000 0 -297003/10000 0 717029/10000 0"/>
-      <polygonVertex at="-210013/5000 0 -210013/5000 0 210013/2500 0"/>
-    </SelectManifestation>
-    <SelectManifestation>
-      <polygonVertex at="-297003/10000 0 -123023/10000 0 481537/5000 0"/>
-      <polygonVertex at="-297003/5000 0 0 0 210013/2500 0"/>
-      <polygonVertex at="-717029/10000 0 -297003/10000 0 717029/10000 0"/>
-      <polygonVertex at="-210013/5000 0 -210013/5000 0 210013/2500 0"/>
-    </SelectManifestation>
-    <SelectManifestation>
-      <polygonVertex at="-297003/10000 0 -123023/10000 0 481537/5000 0"/>
-      <polygonVertex at="-297003/5000 0 0 0 210013/2500 0"/>
-      <polygonVertex at="-717029/10000 0 -297003/10000 0 717029/10000 0"/>
-      <polygonVertex at="-210013/5000 0 -210013/5000 0 210013/2500 0"/>
-    </SelectManifestation>
-    <SelectManifestation>
-      <polygonVertex at="-297003/10000 0 123023/10000 0 481537/5000 0"/>
-      <polygonVertex at="-297003/5000 0 0 0 210013/2500 0"/>
-      <polygonVertex at="-297003/10000 0 -123023/10000 0 481537/5000 0"/>
-      <polygonVertex at="0 0 0 0 1086097/10000 0"/>
-    </SelectManifestation>
-    <SelectManifestation>
-      <polygonVertex at="-297003/10000 0 123023/10000 0 481537/5000 0"/>
-      <polygonVertex at="-297003/5000 0 0 0 210013/2500 0"/>
-      <polygonVertex at="-297003/10000 0 -123023/10000 0 481537/5000 0"/>
-      <polygonVertex at="0 0 0 0 1086097/10000 0"/>
-    </SelectManifestation>
-    <SelectManifestation>
-      <polygonVertex at="-297003/10000 0 123023/10000 0 481537/5000 0"/>
-      <polygonVertex at="-297003/5000 0 0 0 210013/2500 0"/>
-      <polygonVertex at="-297003/10000 0 -123023/10000 0 481537/5000 0"/>
-      <polygonVertex at="0 0 0 0 1086097/10000 0"/>
-    </SelectManifestation>
-    <SelectManifestation>
-      <polygonVertex at="-123023/10000 0 297003/10000 0 481537/5000 0"/>
-      <polygonVertex at="0 0 0 0 1086097/10000 0"/>
-      <polygonVertex at="123023/10000 0 297003/10000 0 481537/5000 0"/>
-      <polygonVertex at="0 0 297003/5000 0 210013/2500 0"/>
-    </SelectManifestation>
-    <SelectManifestation>
-      <polygonVertex at="-123023/10000 0 297003/10000 0 481537/5000 0"/>
-      <polygonVertex at="0 0 0 0 1086097/10000 0"/>
-      <polygonVertex at="123023/10000 0 297003/10000 0 481537/5000 0"/>
-      <polygonVertex at="0 0 297003/5000 0 210013/2500 0"/>
-    </SelectManifestation>
-    <SelectManifestation>
-      <polygonVertex at="-123023/10000 0 297003/10000 0 481537/5000 0"/>
-      <polygonVertex at="0 0 0 0 1086097/10000 0"/>
-      <polygonVertex at="123023/10000 0 297003/10000 0 481537/5000 0"/>
-      <polygonVertex at="0 0 297003/5000 0 210013/2500 0"/>
-    </SelectManifestation>
-    <SelectManifestation>
-      <polygonVertex at="717029/10000 0 297003/10000 0 717029/10000 0"/>
-      <polygonVertex at="297003/5000 0 297003/5000 0 297003/5000 0"/>
-      <polygonVertex at="297003/10000 0 717029/10000 0 717029/10000 0"/>
-      <polygonVertex at="210013/5000 0 210013/5000 0 210013/2500 0"/>
-    </SelectManifestation>
-    <SelectManifestation>
-      <polygonVertex at="717029/10000 0 297003/10000 0 717029/10000 0"/>
-      <polygonVertex at="297003/5000 0 297003/5000 0 297003/5000 0"/>
-      <polygonVertex at="297003/10000 0 717029/10000 0 717029/10000 0"/>
-      <polygonVertex at="210013/5000 0 210013/5000 0 210013/2500 0"/>
-    </SelectManifestation>
-    <SelectManifestation>
-      <polygonVertex at="717029/10000 0 297003/10000 0 717029/10000 0"/>
-      <polygonVertex at="297003/5000 0 297003/5000 0 297003/5000 0"/>
-      <polygonVertex at="297003/10000 0 717029/10000 0 717029/10000 0"/>
-      <polygonVertex at="210013/5000 0 210013/5000 0 210013/2500 0"/>
-    </SelectManifestation>
-    <SelectManifestation>
-      <polygonVertex at="210013/2500 0 0 0 297003/5000 0"/>
-      <polygonVertex at="481537/5000 0 -123023/10000 0 297003/10000 0"/>
-      <polygonVertex at="1086097/10000 0 0 0 0 0"/>
-      <polygonVertex at="481537/5000 0 123023/10000 0 297003/10000 0"/>
-    </SelectManifestation>
-    <SelectManifestation>
-      <polygonVertex at="210013/2500 0 0 0 297003/5000 0"/>
-      <polygonVertex at="481537/5000 0 -123023/10000 0 297003/10000 0"/>
-      <polygonVertex at="1086097/10000 0 0 0 0 0"/>
-      <polygonVertex at="481537/5000 0 123023/10000 0 297003/10000 0"/>
-    </SelectManifestation>
-    <SelectManifestation>
-      <polygonVertex at="210013/2500 0 0 0 297003/5000 0"/>
-      <polygonVertex at="481537/5000 0 -123023/10000 0 297003/10000 0"/>
-      <polygonVertex at="1086097/10000 0 0 0 0 0"/>
-      <polygonVertex at="481537/5000 0 123023/10000 0 297003/10000 0"/>
-    </SelectManifestation>
-    <SelectManifestation>
-      <polygonVertex at="717029/10000 0 -297003/10000 0 717029/10000 0"/>
-      <polygonVertex at="210013/5000 0 -210013/5000 0 210013/2500 0"/>
-      <polygonVertex at="297003/10000 0 -717029/10000 0 717029/10000 0"/>
-      <polygonVertex at="297003/5000 0 -297003/5000 0 297003/5000 0"/>
-    </SelectManifestation>
-    <SelectManifestation>
-      <polygonVertex at="717029/10000 0 -297003/10000 0 717029/10000 0"/>
-      <polygonVertex at="210013/5000 0 -210013/5000 0 210013/2500 0"/>
-      <polygonVertex at="297003/10000 0 -717029/10000 0 717029/10000 0"/>
-      <polygonVertex at="297003/5000 0 -297003/5000 0 297003/5000 0"/>
-    </SelectManifestation>
-    <SelectManifestation>
-      <polygonVertex at="717029/10000 0 -297003/10000 0 717029/10000 0"/>
-      <polygonVertex at="210013/5000 0 -210013/5000 0 210013/2500 0"/>
-      <polygonVertex at="297003/10000 0 -717029/10000 0 717029/10000 0"/>
-      <polygonVertex at="297003/5000 0 -297003/5000 0 297003/5000 0"/>
-    </SelectManifestation>
-    <SelectManifestation>
-      <polygonVertex at="0 0 -297003/5000 0 210013/2500 0"/>
-      <polygonVertex at="297003/10000 0 -717029/10000 0 717029/10000 0"/>
-      <polygonVertex at="210013/5000 0 -210013/5000 0 210013/2500 0"/>
-      <polygonVertex at="123023/10000 0 -297003/10000 0 481537/5000 0"/>
-    </SelectManifestation>
-    <SelectManifestation>
-      <polygonVertex at="0 0 -297003/5000 0 210013/2500 0"/>
-      <polygonVertex at="297003/10000 0 -717029/10000 0 717029/10000 0"/>
-      <polygonVertex at="210013/5000 0 -210013/5000 0 210013/2500 0"/>
-      <polygonVertex at="123023/10000 0 -297003/10000 0 481537/5000 0"/>
-    </SelectManifestation>
-    <SelectManifestation>
-      <polygonVertex at="0 0 -297003/5000 0 210013/2500 0"/>
-      <polygonVertex at="297003/10000 0 -717029/10000 0 717029/10000 0"/>
-      <polygonVertex at="210013/5000 0 -210013/5000 0 210013/2500 0"/>
-      <polygonVertex at="123023/10000 0 -297003/10000 0 481537/5000 0"/>
-    </SelectManifestation>
-    <SelectManifestation>
-      <polygonVertex at="0 0 -297003/5000 0 210013/2500 0"/>
-      <polygonVertex at="123023/10000 0 -297003/10000 0 481537/5000 0"/>
-      <polygonVertex at="0 0 0 0 1086097/10000 0"/>
-      <polygonVertex at="-123023/10000 0 -297003/10000 0 481537/5000 0"/>
-    </SelectManifestation>
-    <SelectManifestation>
-      <polygonVertex at="0 0 -297003/5000 0 210013/2500 0"/>
-      <polygonVertex at="123023/10000 0 -297003/10000 0 481537/5000 0"/>
-      <polygonVertex at="0 0 0 0 1086097/10000 0"/>
-      <polygonVertex at="-123023/10000 0 -297003/10000 0 481537/5000 0"/>
-    </SelectManifestation>
-    <SelectManifestation>
-      <polygonVertex at="0 0 -297003/5000 0 210013/2500 0"/>
-      <polygonVertex at="123023/10000 0 -297003/10000 0 481537/5000 0"/>
-      <polygonVertex at="0 0 0 0 1086097/10000 0"/>
-      <polygonVertex at="-123023/10000 0 -297003/10000 0 481537/5000 0"/>
-    </SelectManifestation>
-    <EndBlock/>
-    <ApplyTool copyColors="true" name="point reflection.builtin/reflection through origin" selectInputs="true"/>
-    <ApplyTool copyColors="true" name="icosahedral.builtin/icosahedral around origin" selectInputs="true"/>
-    <Hide/>
-    <BeginBlock/>
-    <SelectManifestation>
-      <polygonVertex at="-1086097/10000 0 0 0 0 0"/>
-      <polygonVertex at="-481537/5000 0 -123023/10000 0 -297003/10000 0"/>
-      <polygonVertex at="-210013/2500 0 -210013/5000 0 -210013/5000 0"/>
-      <polygonVertex at="-481537/5000 0 -297003/10000 0 -123023/10000 0"/>
-    </SelectManifestation>
-    <SelectManifestation>
-      <polygonVertex at="-1086097/10000 0 0 0 0 0"/>
-      <polygonVertex at="-481537/5000 0 -123023/10000 0 -297003/10000 0"/>
-      <polygonVertex at="-210013/2500 0 -210013/5000 0 -210013/5000 0"/>
-      <polygonVertex at="-481537/5000 0 -297003/10000 0 -123023/10000 0"/>
-    </SelectManifestation>
-    <SelectManifestation>
-      <polygonVertex at="-1086097/10000 0 0 0 0 0"/>
-      <polygonVertex at="-481537/5000 0 -123023/10000 0 -297003/10000 0"/>
-      <polygonVertex at="-210013/2500 0 -210013/5000 0 -210013/5000 0"/>
-      <polygonVertex at="-481537/5000 0 -297003/10000 0 -123023/10000 0"/>
-    </SelectManifestation>
-    <SelectManifestation>
-      <polygonVertex at="-210013/2500 0 0 0 297003/5000 0"/>
-      <polygonVertex at="-717029/10000 0 -297003/10000 0 717029/10000 0"/>
-      <polygonVertex at="-297003/5000 0 0 0 210013/2500 0"/>
-      <polygonVertex at="-717029/10000 0 297003/10000 0 717029/10000 0"/>
-    </SelectManifestation>
-    <SelectManifestation>
-      <polygonVertex at="-210013/2500 0 0 0 297003/5000 0"/>
-      <polygonVertex at="-717029/10000 0 -297003/10000 0 717029/10000 0"/>
-      <polygonVertex at="-297003/5000 0 0 0 210013/2500 0"/>
-      <polygonVertex at="-717029/10000 0 297003/10000 0 717029/10000 0"/>
-    </SelectManifestation>
-    <SelectManifestation>
-      <polygonVertex at="-210013/2500 0 0 0 297003/5000 0"/>
-      <polygonVertex at="-717029/10000 0 -297003/10000 0 717029/10000 0"/>
-      <polygonVertex at="-297003/5000 0 0 0 210013/2500 0"/>
-      <polygonVertex at="-717029/10000 0 297003/10000 0 717029/10000 0"/>
-    </SelectManifestation>
-    <SelectManifestation>
-      <polygonVertex at="-210013/5000 0 -210013/5000 0 210013/2500 0"/>
-      <polygonVertex at="-123023/10000 0 -297003/10000 0 481537/5000 0"/>
-      <polygonVertex at="0 0 0 0 1086097/10000 0"/>
-      <polygonVertex at="-297003/10000 0 -123023/10000 0 481537/5000 0"/>
-    </SelectManifestation>
-    <SelectManifestation>
-      <polygonVertex at="-210013/5000 0 -210013/5000 0 210013/2500 0"/>
-      <polygonVertex at="-123023/10000 0 -297003/10000 0 481537/5000 0"/>
-      <polygonVertex at="0 0 0 0 1086097/10000 0"/>
-      <polygonVertex at="-297003/10000 0 -123023/10000 0 481537/5000 0"/>
-    </SelectManifestation>
-    <SelectManifestation>
-      <polygonVertex at="-210013/5000 0 -210013/5000 0 210013/2500 0"/>
-      <polygonVertex at="-123023/10000 0 -297003/10000 0 481537/5000 0"/>
-      <polygonVertex at="0 0 0 0 1086097/10000 0"/>
-      <polygonVertex at="-297003/10000 0 -123023/10000 0 481537/5000 0"/>
-    </SelectManifestation>
-    <EndBlock/>
-    <ApplyTool copyColors="true" name="point reflection.builtin/reflection through origin" selectInputs="true"/>
-    <ApplyTool copyColors="true" name="icosahedral.builtin/icosahedral around origin" selectInputs="true"/>
-    <Hide/>
-    <Snapshot id="2"/>
-    <Snapshot id="3"/>
+    <Branch>
+      <Snapshot id="1"/>
+      <Snapshot id="4"/>
+      <Branch>
+        <BeginBlock/>
+        <SelectManifestation>
+          <polygonVertex at="0 0 -210013/2500 0 297003/5000 0"/>
+          <polygonVertex at="-297003/10000 0 -717029/10000 0 717029/10000 0"/>
+          <polygonVertex at="-210013/5000 0 -210013/2500 0 210013/5000 0"/>
+          <polygonVertex at="-123023/10000 0 -481537/5000 0 297003/10000 0"/>
+        </SelectManifestation>
+        <SelectManifestation>
+          <polygonVertex at="0 0 -210013/2500 0 297003/5000 0"/>
+          <polygonVertex at="-297003/10000 0 -717029/10000 0 717029/10000 0"/>
+          <polygonVertex at="-210013/5000 0 -210013/2500 0 210013/5000 0"/>
+          <polygonVertex at="-123023/10000 0 -481537/5000 0 297003/10000 0"/>
+        </SelectManifestation>
+        <SelectManifestation>
+          <polygonVertex at="-297003/10000 0 -123023/10000 0 481537/5000 0"/>
+          <polygonVertex at="-297003/5000 0 0 0 210013/2500 0"/>
+          <polygonVertex at="-717029/10000 0 -297003/10000 0 717029/10000 0"/>
+          <polygonVertex at="-210013/5000 0 -210013/5000 0 210013/2500 0"/>
+        </SelectManifestation>
+        <SelectManifestation>
+          <polygonVertex at="-297003/10000 0 -123023/10000 0 481537/5000 0"/>
+          <polygonVertex at="-297003/5000 0 0 0 210013/2500 0"/>
+          <polygonVertex at="-717029/10000 0 -297003/10000 0 717029/10000 0"/>
+          <polygonVertex at="-210013/5000 0 -210013/5000 0 210013/2500 0"/>
+        </SelectManifestation>
+        <SelectManifestation>
+          <polygonVertex at="0 0 -210013/2500 0 297003/5000 0"/>
+          <polygonVertex at="-297003/10000 0 -717029/10000 0 717029/10000 0"/>
+          <polygonVertex at="-210013/5000 0 -210013/2500 0 210013/5000 0"/>
+          <polygonVertex at="-123023/10000 0 -481537/5000 0 297003/10000 0"/>
+        </SelectManifestation>
+        <SelectManifestation>
+          <polygonVertex at="0 0 -210013/2500 0 297003/5000 0"/>
+          <polygonVertex at="-297003/10000 0 -717029/10000 0 717029/10000 0"/>
+          <polygonVertex at="-210013/5000 0 -210013/2500 0 210013/5000 0"/>
+          <polygonVertex at="-123023/10000 0 -481537/5000 0 297003/10000 0"/>
+        </SelectManifestation>
+        <SelectManifestation>
+          <polygonVertex at="0 0 -210013/2500 0 297003/5000 0"/>
+          <polygonVertex at="-297003/10000 0 -717029/10000 0 717029/10000 0"/>
+          <polygonVertex at="-210013/5000 0 -210013/2500 0 210013/5000 0"/>
+          <polygonVertex at="-123023/10000 0 -481537/5000 0 297003/10000 0"/>
+        </SelectManifestation>
+        <SelectManifestation>
+          <polygonVertex at="-297003/10000 0 -123023/10000 0 481537/5000 0"/>
+          <polygonVertex at="-297003/5000 0 0 0 210013/2500 0"/>
+          <polygonVertex at="-717029/10000 0 -297003/10000 0 717029/10000 0"/>
+          <polygonVertex at="-210013/5000 0 -210013/5000 0 210013/2500 0"/>
+        </SelectManifestation>
+        <SelectManifestation>
+          <polygonVertex at="-297003/10000 0 -123023/10000 0 481537/5000 0"/>
+          <polygonVertex at="-297003/5000 0 0 0 210013/2500 0"/>
+          <polygonVertex at="-717029/10000 0 -297003/10000 0 717029/10000 0"/>
+          <polygonVertex at="-210013/5000 0 -210013/5000 0 210013/2500 0"/>
+        </SelectManifestation>
+        <SelectManifestation>
+          <polygonVertex at="-297003/10000 0 -123023/10000 0 481537/5000 0"/>
+          <polygonVertex at="-297003/5000 0 0 0 210013/2500 0"/>
+          <polygonVertex at="-717029/10000 0 -297003/10000 0 717029/10000 0"/>
+          <polygonVertex at="-210013/5000 0 -210013/5000 0 210013/2500 0"/>
+        </SelectManifestation>
+        <SelectManifestation>
+          <polygonVertex at="-297003/10000 0 123023/10000 0 481537/5000 0"/>
+          <polygonVertex at="-297003/5000 0 0 0 210013/2500 0"/>
+          <polygonVertex at="-297003/10000 0 -123023/10000 0 481537/5000 0"/>
+          <polygonVertex at="0 0 0 0 1086097/10000 0"/>
+        </SelectManifestation>
+        <SelectManifestation>
+          <polygonVertex at="-297003/10000 0 123023/10000 0 481537/5000 0"/>
+          <polygonVertex at="-297003/5000 0 0 0 210013/2500 0"/>
+          <polygonVertex at="-297003/10000 0 -123023/10000 0 481537/5000 0"/>
+          <polygonVertex at="0 0 0 0 1086097/10000 0"/>
+        </SelectManifestation>
+        <SelectManifestation>
+          <polygonVertex at="-297003/10000 0 123023/10000 0 481537/5000 0"/>
+          <polygonVertex at="-297003/5000 0 0 0 210013/2500 0"/>
+          <polygonVertex at="-297003/10000 0 -123023/10000 0 481537/5000 0"/>
+          <polygonVertex at="0 0 0 0 1086097/10000 0"/>
+        </SelectManifestation>
+        <SelectManifestation>
+          <polygonVertex at="-123023/10000 0 297003/10000 0 481537/5000 0"/>
+          <polygonVertex at="0 0 0 0 1086097/10000 0"/>
+          <polygonVertex at="123023/10000 0 297003/10000 0 481537/5000 0"/>
+          <polygonVertex at="0 0 297003/5000 0 210013/2500 0"/>
+        </SelectManifestation>
+        <SelectManifestation>
+          <polygonVertex at="-123023/10000 0 297003/10000 0 481537/5000 0"/>
+          <polygonVertex at="0 0 0 0 1086097/10000 0"/>
+          <polygonVertex at="123023/10000 0 297003/10000 0 481537/5000 0"/>
+          <polygonVertex at="0 0 297003/5000 0 210013/2500 0"/>
+        </SelectManifestation>
+        <SelectManifestation>
+          <polygonVertex at="-123023/10000 0 297003/10000 0 481537/5000 0"/>
+          <polygonVertex at="0 0 0 0 1086097/10000 0"/>
+          <polygonVertex at="123023/10000 0 297003/10000 0 481537/5000 0"/>
+          <polygonVertex at="0 0 297003/5000 0 210013/2500 0"/>
+        </SelectManifestation>
+        <SelectManifestation>
+          <polygonVertex at="717029/10000 0 297003/10000 0 717029/10000 0"/>
+          <polygonVertex at="297003/5000 0 297003/5000 0 297003/5000 0"/>
+          <polygonVertex at="297003/10000 0 717029/10000 0 717029/10000 0"/>
+          <polygonVertex at="210013/5000 0 210013/5000 0 210013/2500 0"/>
+        </SelectManifestation>
+        <SelectManifestation>
+          <polygonVertex at="717029/10000 0 297003/10000 0 717029/10000 0"/>
+          <polygonVertex at="297003/5000 0 297003/5000 0 297003/5000 0"/>
+          <polygonVertex at="297003/10000 0 717029/10000 0 717029/10000 0"/>
+          <polygonVertex at="210013/5000 0 210013/5000 0 210013/2500 0"/>
+        </SelectManifestation>
+        <SelectManifestation>
+          <polygonVertex at="717029/10000 0 297003/10000 0 717029/10000 0"/>
+          <polygonVertex at="297003/5000 0 297003/5000 0 297003/5000 0"/>
+          <polygonVertex at="297003/10000 0 717029/10000 0 717029/10000 0"/>
+          <polygonVertex at="210013/5000 0 210013/5000 0 210013/2500 0"/>
+        </SelectManifestation>
+        <SelectManifestation>
+          <polygonVertex at="210013/2500 0 0 0 297003/5000 0"/>
+          <polygonVertex at="481537/5000 0 -123023/10000 0 297003/10000 0"/>
+          <polygonVertex at="1086097/10000 0 0 0 0 0"/>
+          <polygonVertex at="481537/5000 0 123023/10000 0 297003/10000 0"/>
+        </SelectManifestation>
+        <SelectManifestation>
+          <polygonVertex at="210013/2500 0 0 0 297003/5000 0"/>
+          <polygonVertex at="481537/5000 0 -123023/10000 0 297003/10000 0"/>
+          <polygonVertex at="1086097/10000 0 0 0 0 0"/>
+          <polygonVertex at="481537/5000 0 123023/10000 0 297003/10000 0"/>
+        </SelectManifestation>
+        <SelectManifestation>
+          <polygonVertex at="210013/2500 0 0 0 297003/5000 0"/>
+          <polygonVertex at="481537/5000 0 -123023/10000 0 297003/10000 0"/>
+          <polygonVertex at="1086097/10000 0 0 0 0 0"/>
+          <polygonVertex at="481537/5000 0 123023/10000 0 297003/10000 0"/>
+        </SelectManifestation>
+        <SelectManifestation>
+          <polygonVertex at="717029/10000 0 -297003/10000 0 717029/10000 0"/>
+          <polygonVertex at="210013/5000 0 -210013/5000 0 210013/2500 0"/>
+          <polygonVertex at="297003/10000 0 -717029/10000 0 717029/10000 0"/>
+          <polygonVertex at="297003/5000 0 -297003/5000 0 297003/5000 0"/>
+        </SelectManifestation>
+        <SelectManifestation>
+          <polygonVertex at="717029/10000 0 -297003/10000 0 717029/10000 0"/>
+          <polygonVertex at="210013/5000 0 -210013/5000 0 210013/2500 0"/>
+          <polygonVertex at="297003/10000 0 -717029/10000 0 717029/10000 0"/>
+          <polygonVertex at="297003/5000 0 -297003/5000 0 297003/5000 0"/>
+        </SelectManifestation>
+        <SelectManifestation>
+          <polygonVertex at="717029/10000 0 -297003/10000 0 717029/10000 0"/>
+          <polygonVertex at="210013/5000 0 -210013/5000 0 210013/2500 0"/>
+          <polygonVertex at="297003/10000 0 -717029/10000 0 717029/10000 0"/>
+          <polygonVertex at="297003/5000 0 -297003/5000 0 297003/5000 0"/>
+        </SelectManifestation>
+        <SelectManifestation>
+          <polygonVertex at="0 0 -297003/5000 0 210013/2500 0"/>
+          <polygonVertex at="297003/10000 0 -717029/10000 0 717029/10000 0"/>
+          <polygonVertex at="210013/5000 0 -210013/5000 0 210013/2500 0"/>
+          <polygonVertex at="123023/10000 0 -297003/10000 0 481537/5000 0"/>
+        </SelectManifestation>
+        <SelectManifestation>
+          <polygonVertex at="0 0 -297003/5000 0 210013/2500 0"/>
+          <polygonVertex at="297003/10000 0 -717029/10000 0 717029/10000 0"/>
+          <polygonVertex at="210013/5000 0 -210013/5000 0 210013/2500 0"/>
+          <polygonVertex at="123023/10000 0 -297003/10000 0 481537/5000 0"/>
+        </SelectManifestation>
+        <SelectManifestation>
+          <polygonVertex at="0 0 -297003/5000 0 210013/2500 0"/>
+          <polygonVertex at="297003/10000 0 -717029/10000 0 717029/10000 0"/>
+          <polygonVertex at="210013/5000 0 -210013/5000 0 210013/2500 0"/>
+          <polygonVertex at="123023/10000 0 -297003/10000 0 481537/5000 0"/>
+        </SelectManifestation>
+        <SelectManifestation>
+          <polygonVertex at="0 0 -297003/5000 0 210013/2500 0"/>
+          <polygonVertex at="123023/10000 0 -297003/10000 0 481537/5000 0"/>
+          <polygonVertex at="0 0 0 0 1086097/10000 0"/>
+          <polygonVertex at="-123023/10000 0 -297003/10000 0 481537/5000 0"/>
+        </SelectManifestation>
+        <SelectManifestation>
+          <polygonVertex at="0 0 -297003/5000 0 210013/2500 0"/>
+          <polygonVertex at="123023/10000 0 -297003/10000 0 481537/5000 0"/>
+          <polygonVertex at="0 0 0 0 1086097/10000 0"/>
+          <polygonVertex at="-123023/10000 0 -297003/10000 0 481537/5000 0"/>
+        </SelectManifestation>
+        <SelectManifestation>
+          <polygonVertex at="0 0 -297003/5000 0 210013/2500 0"/>
+          <polygonVertex at="123023/10000 0 -297003/10000 0 481537/5000 0"/>
+          <polygonVertex at="0 0 0 0 1086097/10000 0"/>
+          <polygonVertex at="-123023/10000 0 -297003/10000 0 481537/5000 0"/>
+        </SelectManifestation>
+        <EndBlock/>
+        <ApplyTool copyColors="true" name="point reflection.builtin/reflection through origin" selectInputs="true"/>
+        <ApplyTool copyColors="true" name="icosahedral.builtin/icosahedral around origin" selectInputs="true"/>
+        <Hide>
+          <Boolean attrName="org.vorthmann.zome.editor.Command.LOADING_FROM_FILE" value="true"/>
+        </Hide>
+        <BeginBlock/>
+        <SelectManifestation>
+          <polygonVertex at="-1086097/10000 0 0 0 0 0"/>
+          <polygonVertex at="-481537/5000 0 -123023/10000 0 -297003/10000 0"/>
+          <polygonVertex at="-210013/2500 0 -210013/5000 0 -210013/5000 0"/>
+          <polygonVertex at="-481537/5000 0 -297003/10000 0 -123023/10000 0"/>
+        </SelectManifestation>
+        <SelectManifestation>
+          <polygonVertex at="-1086097/10000 0 0 0 0 0"/>
+          <polygonVertex at="-481537/5000 0 -123023/10000 0 -297003/10000 0"/>
+          <polygonVertex at="-210013/2500 0 -210013/5000 0 -210013/5000 0"/>
+          <polygonVertex at="-481537/5000 0 -297003/10000 0 -123023/10000 0"/>
+        </SelectManifestation>
+        <SelectManifestation>
+          <polygonVertex at="-1086097/10000 0 0 0 0 0"/>
+          <polygonVertex at="-481537/5000 0 -123023/10000 0 -297003/10000 0"/>
+          <polygonVertex at="-210013/2500 0 -210013/5000 0 -210013/5000 0"/>
+          <polygonVertex at="-481537/5000 0 -297003/10000 0 -123023/10000 0"/>
+        </SelectManifestation>
+        <SelectManifestation>
+          <polygonVertex at="-210013/2500 0 0 0 297003/5000 0"/>
+          <polygonVertex at="-717029/10000 0 -297003/10000 0 717029/10000 0"/>
+          <polygonVertex at="-297003/5000 0 0 0 210013/2500 0"/>
+          <polygonVertex at="-717029/10000 0 297003/10000 0 717029/10000 0"/>
+        </SelectManifestation>
+        <SelectManifestation>
+          <polygonVertex at="-210013/2500 0 0 0 297003/5000 0"/>
+          <polygonVertex at="-717029/10000 0 -297003/10000 0 717029/10000 0"/>
+          <polygonVertex at="-297003/5000 0 0 0 210013/2500 0"/>
+          <polygonVertex at="-717029/10000 0 297003/10000 0 717029/10000 0"/>
+        </SelectManifestation>
+        <SelectManifestation>
+          <polygonVertex at="-210013/2500 0 0 0 297003/5000 0"/>
+          <polygonVertex at="-717029/10000 0 -297003/10000 0 717029/10000 0"/>
+          <polygonVertex at="-297003/5000 0 0 0 210013/2500 0"/>
+          <polygonVertex at="-717029/10000 0 297003/10000 0 717029/10000 0"/>
+        </SelectManifestation>
+        <SelectManifestation>
+          <polygonVertex at="-210013/5000 0 -210013/5000 0 210013/2500 0"/>
+          <polygonVertex at="-123023/10000 0 -297003/10000 0 481537/5000 0"/>
+          <polygonVertex at="0 0 0 0 1086097/10000 0"/>
+          <polygonVertex at="-297003/10000 0 -123023/10000 0 481537/5000 0"/>
+        </SelectManifestation>
+        <SelectManifestation>
+          <polygonVertex at="-210013/5000 0 -210013/5000 0 210013/2500 0"/>
+          <polygonVertex at="-123023/10000 0 -297003/10000 0 481537/5000 0"/>
+          <polygonVertex at="0 0 0 0 1086097/10000 0"/>
+          <polygonVertex at="-297003/10000 0 -123023/10000 0 481537/5000 0"/>
+        </SelectManifestation>
+        <SelectManifestation>
+          <polygonVertex at="-210013/5000 0 -210013/5000 0 210013/2500 0"/>
+          <polygonVertex at="-123023/10000 0 -297003/10000 0 481537/5000 0"/>
+          <polygonVertex at="0 0 0 0 1086097/10000 0"/>
+          <polygonVertex at="-297003/10000 0 -123023/10000 0 481537/5000 0"/>
+        </SelectManifestation>
+        <EndBlock/>
+        <ApplyTool copyColors="true" name="point reflection.builtin/reflection through origin" selectInputs="true"/>
+        <ApplyTool copyColors="true" name="icosahedral.builtin/icosahedral around origin" selectInputs="true"/>
+        <Hide>
+          <Boolean attrName="org.vorthmann.zome.editor.Command.LOADING_FROM_FILE" value="true"/>
+        </Hide>
+        <Snapshot id="2"/>
+        <Snapshot id="3"/>
+      </Branch>
+      <AdjustSelectionByClass balls="SELECT" originLast="true" panels="IGNORE" struts="IGNORE"/>
+      <Delete/>
+      <BeginBlock/>
+      <SelectManifestation>
+        <polygonVertex at="-717029/10000 0 -297003/10000 0 717029/10000 0"/>
+        <polygonVertex at="-210013/2500 0 -210013/5000 0 210013/5000 0"/>
+        <polygonVertex at="-717029/10000 0 -717029/10000 0 297003/10000 0"/>
+        <polygonVertex at="-297003/5000 0 -297003/5000 0 297003/5000 0"/>
+      </SelectManifestation>
+      <SelectManifestation>
+        <polygonVertex at="-297003/10000 0 -123023/10000 0 481537/5000 0"/>
+        <polygonVertex at="-297003/5000 0 0 0 210013/2500 0"/>
+        <polygonVertex at="-717029/10000 0 -297003/10000 0 717029/10000 0"/>
+        <polygonVertex at="-210013/5000 0 -210013/5000 0 210013/2500 0"/>
+      </SelectManifestation>
+      <SelectManifestation>
+        <polygonVertex at="-297003/10000 0 123023/10000 0 481537/5000 0"/>
+        <polygonVertex at="-210013/5000 0 210013/5000 0 210013/2500 0"/>
+        <polygonVertex at="-717029/10000 0 297003/10000 0 717029/10000 0"/>
+        <polygonVertex at="-297003/5000 0 0 0 210013/2500 0"/>
+      </SelectManifestation>
+      <SelectManifestation>
+        <polygonVertex at="-297003/10000 0 123023/10000 0 481537/5000 0"/>
+        <polygonVertex at="-210013/5000 0 210013/5000 0 210013/2500 0"/>
+        <polygonVertex at="-717029/10000 0 297003/10000 0 717029/10000 0"/>
+        <polygonVertex at="-297003/5000 0 0 0 210013/2500 0"/>
+      </SelectManifestation>
+      <SelectManifestation>
+        <polygonVertex at="0 0 297003/5000 0 210013/2500 0"/>
+        <polygonVertex at="-297003/10000 0 717029/10000 0 717029/10000 0"/>
+        <polygonVertex at="-210013/5000 0 210013/5000 0 210013/2500 0"/>
+        <polygonVertex at="-123023/10000 0 297003/10000 0 481537/5000 0"/>
+      </SelectManifestation>
+      <SelectManifestation>
+        <polygonVertex at="-297003/10000 0 123023/10000 0 481537/5000 0"/>
+        <polygonVertex at="-210013/5000 0 210013/5000 0 210013/2500 0"/>
+        <polygonVertex at="-717029/10000 0 297003/10000 0 717029/10000 0"/>
+        <polygonVertex at="-297003/5000 0 0 0 210013/2500 0"/>
+      </SelectManifestation>
+      <SelectManifestation>
+        <polygonVertex at="-210013/5000 0 210013/5000 0 210013/2500 0"/>
+        <polygonVertex at="-297003/10000 0 717029/10000 0 717029/10000 0"/>
+        <polygonVertex at="-297003/5000 0 297003/5000 0 297003/5000 0"/>
+        <polygonVertex at="-717029/10000 0 297003/10000 0 717029/10000 0"/>
+      </SelectManifestation>
+      <SelectManifestation>
+        <polygonVertex at="-123023/10000 0 481537/5000 0 297003/10000 0"/>
+        <polygonVertex at="0 0 210013/2500 0 297003/5000 0"/>
+        <polygonVertex at="123023/10000 0 481537/5000 0 297003/10000 0"/>
+        <polygonVertex at="0 0 1086097/10000 0 0 0"/>
+      </SelectManifestation>
+      <SelectManifestation>
+        <polygonVertex at="297003/10000 0 717029/10000 0 717029/10000 0"/>
+        <polygonVertex at="0 0 210013/2500 0 297003/5000 0"/>
+        <polygonVertex at="-297003/10000 0 717029/10000 0 717029/10000 0"/>
+        <polygonVertex at="0 0 297003/5000 0 210013/2500 0"/>
+      </SelectManifestation>
+      <SelectManifestation>
+        <polygonVertex at="0 0 297003/5000 0 210013/2500 0"/>
+        <polygonVertex at="123023/10000 0 297003/10000 0 481537/5000 0"/>
+        <polygonVertex at="210013/5000 0 210013/5000 0 210013/2500 0"/>
+        <polygonVertex at="297003/10000 0 717029/10000 0 717029/10000 0"/>
+      </SelectManifestation>
+      <SelectManifestation>
+        <polygonVertex at="717029/10000 0 297003/10000 0 717029/10000 0"/>
+        <polygonVertex at="210013/5000 0 210013/5000 0 210013/2500 0"/>
+        <polygonVertex at="297003/10000 0 123023/10000 0 481537/5000 0"/>
+        <polygonVertex at="297003/5000 0 0 0 210013/2500 0"/>
+      </SelectManifestation>
+      <SelectManifestation>
+        <polygonVertex at="210013/5000 0 -210013/5000 0 210013/2500 0"/>
+        <polygonVertex at="717029/10000 0 -297003/10000 0 717029/10000 0"/>
+        <polygonVertex at="297003/5000 0 0 0 210013/2500 0"/>
+        <polygonVertex at="297003/10000 0 -123023/10000 0 481537/5000 0"/>
+      </SelectManifestation>
+      <SelectManifestation>
+        <polygonVertex at="0 0 -297003/5000 0 210013/2500 0"/>
+        <polygonVertex at="297003/10000 0 -717029/10000 0 717029/10000 0"/>
+        <polygonVertex at="210013/5000 0 -210013/5000 0 210013/2500 0"/>
+        <polygonVertex at="123023/10000 0 -297003/10000 0 481537/5000 0"/>
+      </SelectManifestation>
+      <SelectManifestation>
+        <polygonVertex at="0 0 -297003/5000 0 210013/2500 0"/>
+        <polygonVertex at="123023/10000 0 -297003/10000 0 481537/5000 0"/>
+        <polygonVertex at="0 0 0 0 1086097/10000 0"/>
+        <polygonVertex at="-123023/10000 0 -297003/10000 0 481537/5000 0"/>
+      </SelectManifestation>
+      <SelectManifestation>
+        <polygonVertex at="0 0 0 0 1086097/10000 0"/>
+        <polygonVertex at="123023/10000 0 -297003/10000 0 481537/5000 0"/>
+        <polygonVertex at="210013/5000 0 -210013/5000 0 210013/2500 0"/>
+        <polygonVertex at="297003/10000 0 -123023/10000 0 481537/5000 0"/>
+      </SelectManifestation>
+      <SelectManifestation>
+        <polygonVertex at="297003/10000 0 -717029/10000 0 717029/10000 0"/>
+        <polygonVertex at="0 0 -297003/5000 0 210013/2500 0"/>
+        <polygonVertex at="-297003/10000 0 -717029/10000 0 717029/10000 0"/>
+        <polygonVertex at="0 0 -210013/2500 0 297003/5000 0"/>
+      </SelectManifestation>
+      <SelectManifestation>
+        <polygonVertex at="717029/10000 0 -717029/10000 0 297003/10000 0"/>
+        <polygonVertex at="297003/5000 0 -297003/5000 0 297003/5000 0"/>
+        <polygonVertex at="297003/10000 0 -717029/10000 0 717029/10000 0"/>
+        <polygonVertex at="210013/5000 0 -210013/2500 0 210013/5000 0"/>
+      </SelectManifestation>
+      <EndBlock/>
+      <ApplyTool copyColors="true" name="point reflection.builtin/reflection through origin" selectInputs="true"/>
+      <ApplyTool copyColors="true" name="icosahedral.builtin/icosahedral around origin" selectInputs="true"/>
+      <Hide/>
+      <Snapshot id="5"/>
+    </Branch>
+    <AdjustSelectionByClass balls="SELECT" originLast="true" panels="IGNORE" struts="IGNORE"/>
+    <Delete/>
+    <Snapshot id="6"/>
   </EditHistory>
   <notes>
-    <page snapshot="2" title="">
-      <ViewModel distance="905.8551025390625" far="1811.7098388671875" near="2.2646374702453613" parallel="false" stereoAngle="0.0" width="407.63482666015625">
+    <page snapshot="5" title="">
+      <ViewModel distance="961.8701782226562" far="1923.7398681640625" near="2.404675006866455" parallel="false" stereoAngle="0.0" width="432.8415832519531">
         <LookAtPoint x="0.0" y="0.0" z="0.0"/>
         <UpDirection x="0.0" y="1.0" z="0.0"/>
         <LookDirection x="0.0" y="0.0" z="-1.0"/>
       </ViewModel>
       <content xml:space="preserve"/>
     </page>
-    <page snapshot="4" title="">
-      <ViewModel distance="905.8551025390625" far="1811.7098388671875" near="2.2646374702453613" parallel="false" stereoAngle="0.0" width="407.63482666015625">
+    <page snapshot="6" title="">
+      <ViewModel distance="961.8701782226562" far="1923.7398681640625" near="2.404675006866455" parallel="false" stereoAngle="0.0" width="432.8415832519531">
         <LookAtPoint x="0.0" y="0.0" z="0.0"/>
         <UpDirection x="0.0" y="1.0" z="0.0"/>
         <LookDirection x="0.0" y="0.0" z="-1.0"/>
