@@ -171,16 +171,16 @@
     <page snapshot="0" title="">
       <ViewModel distance="108.73126983642578" far="217.46253967285156" near="0.27182817459106445" parallel="false" stereoAngle="0.0" width="48.92906951904297">
         <LookAtPoint x="0.0" y="0.0" z="0.0"/>
-        <UpDirection x="0.06555857509374619" y="0.9679608345031738" z="0.24239042401313782"/>
-        <LookDirection x="-0.16776692867279053" y="0.25014713406562805" z="-0.9535619020462036"/>
+        <UpDirection x="0.0" y="1.0" z="0.0"/>
+        <LookDirection x="0.0" y="0.0" z="-1.0"/>
       </ViewModel>
       <content xml:space="preserve"/>
     </page>
     <page snapshot="1" title="">
       <ViewModel distance="108.73126983642578" far="217.46253967285156" near="0.27182817459106445" parallel="false" stereoAngle="0.0" width="48.92906951904297">
         <LookAtPoint x="0.0" y="0.0" z="0.0"/>
-        <UpDirection x="0.06555857509374619" y="0.9679608345031738" z="0.24239042401313782"/>
-        <LookDirection x="-0.16776692867279053" y="0.25014713406562805" z="-0.9535619020462036"/>
+        <UpDirection x="0.0" y="1.0" z="0.0"/>
+        <LookDirection x="0.0" y="0.0" z="-1.0"/>
       </ViewModel>
       <content xml:space="preserve"/>
     </page>
@@ -193,8 +193,8 @@
   <Viewing>
     <ViewModel distance="108.73126983642578" far="217.46253967285156" near="0.27182817459106445" parallel="false" stereoAngle="0.0" width="48.92906951904297">
       <LookAtPoint x="0.0" y="0.0" z="0.0"/>
-      <UpDirection x="0.06555857509374619" y="0.9679608345031738" z="0.24239042401313782"/>
-      <LookDirection x="-0.16776692867279053" y="0.25014713406562805" z="-0.9535619020462036"/>
+      <UpDirection x="0.0" y="1.0" z="0.0"/>
+      <LookDirection x="0.0" y="0.0" z="-1.0"/>
     </ViewModel>
   </Viewing>
   <SymmetrySystem name="icosahedral" renderingStyle="printable">
