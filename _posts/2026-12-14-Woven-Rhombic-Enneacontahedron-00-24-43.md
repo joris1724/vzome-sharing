@@ -4,6 +4,7 @@ description: A self-supporting edge model visualizing the ten zones of the Rhomb
 image: https://joris1724.github.io/vzome-sharing/2026/12/14/00-24-43-Woven-Rhombic-Enneacontahedron/Woven-Rhombic-Enneacontahedron.jpg
 published: true
 layout: vzome
+tags: [transformations]
 ---
 
 {% comment %}

@@ -4,6 +4,7 @@ description: A compilation of vZome models for the Zonohedrification of all thir
 image: https://joris1724.github.io/vzome-sharing/2026/12/17/07-10-18-Zonohedrificated-Archimedean-Solids/UZ25.png
 published: true
 layout: vzome
+tags: [transformations]
 ---
 
 {% comment %}

@@ -27,14 +27,15 @@ rss-description: My vZome Designs
 ###############################################
 
 navbar-links:
-  3D Compounds: "/compounds"
-  3D Stellations: "/stellations"
-  Toroids: "/toroids"
-  Honeycombs: "/tessalations"
-  4D Polychora: "/polychora"
   5D+ Polytopes: "/polytopes"
-  About: "/about"
-  vZome Home: "https://www.vzome.com"
+  4D Polychora: "/polychora"
+  Honeycombs: "/tessalations"
+  Toroids: "/toroids"
+  3D Transformations: "/transformations"
+  3D Stellations: "/stellations"
+  3D Compounds: "/compounds"
+#  About: "/about"
+#  vZome Home: "https://www.vzome.com"
 
 ################
 # --- Logo --- #
@@ -62,7 +63,7 @@ social-network-links:
 #  email: "info@vzome.com"
 #  rss: true  # remove this line if you don't want to show an RSS link at the bottom
 #  facebook: yourfb
-#  github: yourgh
+github: joris1724
 #  twitter: yourtwitter
 #  youtube: c/yourchannel
 #  discord: invite/werljewlrk
@@ -101,10 +102,10 @@ share-links-active:
 
 # How to display the link to your website in the footer
 # Remove this if you don't want a link in the footer
-#url-pretty: "MyWebsite.com"
+# url-pretty: "MyWebsite.com"
 
 # Excerpt word length - Truncate the excerpt of each post on the feed page to the specified number of words
-excerpt_length: 50
+excerpt_length: 60
 
 # Whether or not to show an excerpt for every blog post in the feed page
 feed_show_excerpt: true
@@ -274,7 +275,7 @@ defaults:
       social-share: true # add social media sharing buttons to all blog posts
       # author: "John Doe"
       # This description will be used for any page/post that does not define its own.
-      description: A 3D design created in vZome.  Use your mouse or touch to interact.
+      description: TODO
   -
     scope:
       path: "" # any file that's not a post will be a "page" layout by default

@@ -4,6 +4,7 @@ description: A self-supporting edge model visualizing the six zones of the Rhomb
 image: https://joris1724.github.io/vzome-sharing/2026/12/13/14-12-35-Woven-Rhombic-Triacontahedron/Woven-Rhombic-Triacontahedron.jpg
 published: true
 layout: vzome
+tags: [transformations]
 ---
 
 {% comment %}

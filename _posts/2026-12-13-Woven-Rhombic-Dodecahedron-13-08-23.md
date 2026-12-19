@@ -4,6 +4,7 @@ description: A self-supporting edge model emphasizing the Rhombic Dodecahedron a
 image: https://joris1724.github.io/vzome-sharing/2026/12/13/13-08-23-Woven-Rhombic-Dodecahedron/Woven-Rhombic-Dodecahedron.jpg
 published: true
 layout: vzome
+tags: [transformations]
 ---
 
 {% comment %}
