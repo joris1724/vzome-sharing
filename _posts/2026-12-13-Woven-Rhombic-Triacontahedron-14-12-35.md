@@ -28,7 +28,7 @@ The Rhombic Triacontahedron is a parallelogram-only zonohedron. The 30 faces for
   </figcaption>
 </figure>
 
-Taking the same approach as for the <a href="https://joris1724.github.io/vzome-sharing/2026/12/13/Woven-Rhombic-Dodecahedron-13-08-23.html">Rhombic Dodecahedron</a>, the model is centrally projected onto a sphere and the connectors are removed. Struts (designed in vZome and OpenSCAD) support themselves, held together by tension alone. There is only <b>one strut type</b> to consider, in two <i>flavours</i>: either the <b>endpoints</b> must be bended <b>over</b> neighbouring edges and pass <b>under</b> a crossing edge, or the <b>endpoints</b> must be bended <b>under</b> neighbouring edges and pass <b>over</b> a crossing edge. An easy and pleasant model to build, with a very sturdy result.
+Taking the same approach as for the <a href="https://joris1724.github.io/vzome-sharing/2026/12/13/Woven-Rhombic-Dodecahedron-13-08-23.html">Rhombic Dodecahedron</a>, the model is centrally projected onto a sphere and the connectors are removed. Struts (designed in vZome and OpenSCAD) support themselves, held together by tension alone. There is only <b>one strut type</b> to consider, in two <i>flavours</i>: either the <b>endpoints</b> must be bent <b>over</b> neighbouring edges and pass <b>under</b> a crossing edge, or the <b>endpoints</b> must be bent <b>under</b> neighbouring edges and pass <b>over</b> a crossing edge. An easy and pleasant model to build, with a very sturdy result.
 
 <figure style="width: 87%; margin: 5%">
     <img  style="width: 100%"
